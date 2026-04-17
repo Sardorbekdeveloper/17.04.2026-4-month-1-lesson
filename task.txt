@@ -1,0 +1,4 @@
+3 ta promise yarating. Promiselardan birinchi resolve bo'lgan natijani qaytaring.
+Animal degan class yarating va undan abstract qilib 3 ta yangi obyektda foydalaning.
+3 ta static method yarating uni vazifasini o'zingiz belgilang.
+class ichida encapsulationdan foydalaning va encapsulation qiymat beradigan bo'lsin.
